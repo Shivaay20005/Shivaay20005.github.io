@@ -3,27 +3,95 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shivaay (Shivaay20005) — ShivaayMusic &amp; Projects</title>
-  <meta name="description" content="Official GitHub Pages site of Shivaay (Shivaay20005) — Developer of ShivaayMusic for Android and Windows, bots, AI tools, and open-source utilities." />
-  <meta name="keywords" content="Shivaay20005, Shivaay, ShivaayMusic, ShivaayMusic Android, ShivaayMusic Windows, Flutter Music App" />
+  <title>Priyanshu Yadav (Shivaay20005) — Shivaay | Delhi University Developer &amp; ShivaayMusic</title>
+  <meta name="description" content="Official website of Priyanshu Yadav (Shivaay / Shivaay20005), Computer Science student at Delhi University (ANDC) and creator of ShivaayMusic for Android & Windows, Damroo, and open-source tools." />
+  <meta name="keywords" content="Shivaay20005, Priyanshu Yadav, Shivaay, Priyanshu Yadav Delhi University, ANDC Delhi University, ShivaayMusic, ShivaayMusic Android, ShivaayMusic Windows, Damroo App, ShivaayNet" />
+  <meta name="author" content="Priyanshu Yadav (Shivaay20005)" />
+  <link rel="canonical" href="https://shivaay20005.github.io/" />
+
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Priyanshu Yadav (Shivaay20005) — Developer &amp; Creator of ShivaayMusic" />
+  <meta property="og:description" content="Computer Science @ Delhi University (ANDC). Creator of ShivaayMusic (Android & Windows), Damroo, and open-source apps." />
+  <meta property="og:url" content="https://shivaay20005.github.io/" />
+  <meta property="og:site_name" content="Shivaay20005" />
+  <meta property="profile:username" content="Shivaay20005" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Priyanshu Yadav (Shivaay20005) — ShivaayMusic &amp; Projects" />
+  <meta name="twitter:description" content="Official portfolio &amp; public repositories of Priyanshu Yadav (Shivaay / Shivaay20005) from Delhi University." />
+
+  <!-- Structured Data (JSON-LD) for Google Search & Knowledge Graph -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://shivaay20005.github.io/#person",
+        "name": "Priyanshu Yadav",
+        "alternateName": ["Shivaay", "Shivaay20005"],
+        "url": "https://shivaay20005.github.io/",
+        "email": "mailto:shivaay20005@gmail.com",
+        "jobTitle": "Software Developer",
+        "description": "Computer Science student at Acharya Narendra Dev College (University of Delhi) and creator of ShivaayMusic for Android and Windows.",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Delhi (Acharya Narendra Dev College)"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "New Delhi",
+          "addressCountry": "IN"
+        },
+        "sameAs": [
+          "https://github.com/Shivaay20005",
+          "https://github.com/Shivaay20005/shivaaymusic",
+          "https://github.com/Shivaay20005/ShivaayMusic-Windows-release",
+          "https://shivaaymusic.netlify.app/",
+          "https://instagram.com/bhole_lover_shivaay_",
+          "https://t.me/shivaaymusic"
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "ShivaayMusic",
+        "operatingSystem": "Android, Windows",
+        "applicationCategory": "MultimediaApplication",
+        "author": { "@id": "https://shivaay20005.github.io/#person" },
+        "url": "https://github.com/Shivaay20005/shivaaymusic",
+        "downloadUrl": "https://github.com/Shivaay20005/shivaaymusic/releases/latest",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    ]
+  }
+  </script>
+
   <style>
     :root {
       color-scheme: light dark;
-      --bg: #0d0d12;
-      --card: #16161f;
+      --bg: #0b0b10;
+      --card: #14141d;
       --text: #f4f4f5;
       --muted: #a1a1aa;
       --accent: #a78bfa;
       --border: #272736;
+      --badge: rgba(167, 139, 250, 0.14);
     }
     @media (prefers-color-scheme: light) {
       :root {
-        --bg: #f7f7fb;
+        --bg: #f6f7fb;
         --card: #ffffff;
         --text: #18181b;
         --muted: #52525b;
         --accent: #7c3aed;
         --border: #e4e4e7;
+        --badge: rgba(124, 58, 237, 0.1);
       }
     }
     * { box-sizing: border-box; }
@@ -33,30 +101,51 @@
       background: var(--bg);
       color: var(--text);
       line-height: 1.65;
-      padding: 32px 16px;
+      padding: 28px 16px 56px;
     }
     .container {
-      max-width: 780px;
+      max-width: 880px;
       margin: 0 auto;
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 32px 28px;
+      border-radius: 18px;
+      padding: 34px 28px;
     }
-    h1 { margin: 0 0 8px; color: var(--accent); font-size: 1.9rem; }
-    p.lead { margin: 0 0 24px; color: var(--muted); }
-    .card-grid { display: grid; gap: 14px; margin: 20px 0; }
+    .tag {
+      display: inline-block;
+      background: var(--badge);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 8px; font-size: 2rem; color: var(--accent); }
+    p.lead { margin: 0 0 22px; color: var(--muted); font-size: 1.02rem; }
+    h2 {
+      margin: 28px 0 12px;
+      font-size: 1.25rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
     .card {
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 16px 18px;
     }
-    .card h2 { margin: 0 0 6px; font-size: 1.15rem; }
-    .card p { margin: 0 0 10px; color: var(--muted); font-size: 0.95rem; }
+    .card h3 { margin: 0 0 6px; font-size: 1.08rem; }
+    .card p { margin: 0 0 10px; color: var(--muted); font-size: 0.92rem; }
     a { color: var(--accent); text-decoration: none; font-weight: 600; }
     a:hover { text-decoration: underline; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; }
     footer {
-      margin-top: 28px;
+      margin-top: 30px;
       padding-top: 16px;
       border-top: 1px solid var(--border);
       color: var(--muted);
@@ -66,36 +155,72 @@
 </head>
 <body>
   <main class="container">
-    <h1>Shivaay (Shivaay20005)</h1>
+    <span class="tag">@Shivaay20005 &bull; Delhi University (ANDC)</span>
+    <h1>Priyanshu Yadav (Shivaay)</h1>
     <p class="lead">
-      Developer of <strong>ShivaayMusic</strong> — Cross-platform, ad-free music streaming app for Android &amp; Windows, plus automation bots and developer tools.
+      Computer Science developer from <strong>Delhi University (Acharya Narendra Dev College)</strong>,
+      known online as <strong>Shivaay</strong> (<strong>Shivaay20005</strong>). Creator of
+      <strong>ShivaayMusic</strong> — a free, ad-free cross-platform music streaming app for Android &amp; Windows.
     </p>
 
-    <div class="card-grid">
-      <section class="card">
-        <h2>ShivaayMusic — Android Release</h2>
+    <div class="links">
+      <a href="https://github.com/Shivaay20005">GitHub (@Shivaay20005)</a>
+      <a href="https://shivaaymusic.netlify.app/">ShivaayMusic Website</a>
+      <a href="https://shivaay20005.github.io/shivaaymusic-privacy.html">Privacy Policy</a>
+      <a href="https://instagram.com/bhole_lover_shivaay_">Instagram</a>
+      <a href="https://t.me/shivaaymusic">Telegram (@shivaaymusic)</a>
+    </div>
+
+    <h2>Featured Free &amp; Public Repositories</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>ShivaayMusic (Android)</h3>
         <p>Ad-free Material Design 3 music streaming app with Cloud Sync, Music Rooms, Radio, Podcasts, and Wrapped.</p>
         <a href="https://github.com/Shivaay20005/shivaaymusic">github.com/Shivaay20005/shivaaymusic</a>
-      </section>
+      </article>
 
-      <section class="card">
-        <h2>ShivaayMusic — Windows Release</h2>
-        <p>Windows desktop installer (EXE) &amp; portable build for ShivaayMusic.</p>
+      <article class="card">
+        <h3>ShivaayMusic (Windows)</h3>
+        <p>Windows desktop installer (EXE) &amp; portable release of ShivaayMusic built with Flutter.</p>
         <a href="https://github.com/Shivaay20005/ShivaayMusic-Windows-release">github.com/Shivaay20005/ShivaayMusic-Windows-release</a>
-      </section>
+      </article>
 
-      <section class="card">
-        <h2>Links &amp; Documentation</h2>
-        <p>Official website, GitHub profile, and Privacy Policy for ShivaayMusic.</p>
-        <a href="https://github.com/Shivaay20005">GitHub Profile</a> &middot;
-        <a href="https://shivaaymusic.netlify.app/">Official Website</a> &middot;
-        <a href="https://shivaay20005.github.io/shivaaymusic-privacy.html">Privacy Policy</a>
-      </section>
+      <article class="card">
+        <h3>Damroo Music App</h3>
+        <p>Released version of the Damroo Music Android application.</p>
+        <a href="https://github.com/Shivaay20005/damroo-app">github.com/Shivaay20005/damroo-app</a>
+      </article>
+
+      <article class="card">
+        <h3>PDF Dark Mode Convertor</h3>
+        <p>Free web utility to convert light-theme PDFs into comfortable dark-mode PDFs.</p>
+        <a href="https://github.com/Shivaay20005/Pdf_Dark_Mode_Convertor">github.com/Shivaay20005/Pdf_Dark_Mode_Convertor</a>
+      </article>
+
+      <article class="card">
+        <h3>ShivaayNet App</h3>
+        <p>Android utility application for seamless internet access.</p>
+        <a href="https://github.com/Shivaay20005/ShivaayNet-app">github.com/Shivaay20005/ShivaayNet-app</a>
+      </article>
+
+      <article class="card">
+        <h3>Prolog &amp; AI Algorithms</h3>
+        <p>Collection of Artificial Intelligence algorithms and logic programming solutions in Prolog.</p>
+        <a href="https://github.com/Shivaay20005/Prolog-Programming-">github.com/Shivaay20005/Prolog-Programming-</a>
+      </article>
+
+      <article class="card">
+        <h3>College Portal (DU / ANDC)</h3>
+        <p>College portal and Acharya Narendra Dev College (Delhi University) web projects.</p>
+        <a href="https://github.com/Shivaay20005/College_Portal_-Shivaay">College_Portal_-Shivaay</a> &middot;
+        <a href="https://github.com/Shivaay20005/Andc_College">Andc_College</a>
+      </article>
     </div>
 
     <footer>
-      Contact: <a href="mailto:shivaay20005@gmail.com">shivaay20005@gmail.com</a> &middot;
-      <a href="https://t.me/shivaaymusic">@shivaaymusic</a>
+      <strong>Priyanshu Yadav (Shivaay20005)</strong> &middot;
+      <a href="mailto:shivaay20005@gmail.com">shivaay20005@gmail.com</a> &middot;
+      New Delhi, India
     </footer>
   </main>
 </body>
