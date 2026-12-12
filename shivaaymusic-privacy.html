@@ -96,21 +96,27 @@
     <h2>1. Information We Collect &amp; Store</h2>
     <ul>
       <li>
-        <strong>Account Information (Optional):</strong> Core music playback and local library
-        features work without signing in. If you choose to sign in using Email/Password or Google
-        Sign-In (via Firebase Authentication), we store your email address, display name, user ID,
-        and profile photo URL to enable Cloud Sync and Music Rooms.
+        <strong>Account Information (Required):</strong> Signing in via Email/Password or Google
+        Sign-In (Firebase Authentication) is required to access ShivaayMusic. When you sign in, we
+        collect and store your email address, display name, user ID, and profile photo URL to
+        authenticate your account, sync your library, and enable Music Rooms.
       </li>
       <li>
-        <strong>Library, Wrapped Stats &amp; Preferences:</strong> Playlists, liked songs, listening
-        history (used for your local Wrapped summary), and app settings are stored locally on your
-        device (via Hive). If you are signed in, your library and preferences may be synced to
-        Cloud Firestore.
+        <strong>Listening Analytics &amp; Wrapped Stats:</strong> ShivaayMusic tracks your
+        listening analytics and playback activity (such as songs played, artists, play counts,
+        listening duration, and Wrapped summaries) as well as basic app usage/diagnostics. This data
+        is stored locally (via Hive) and synced to Cloud Firestore to personalize recommendations,
+        sync across devices, and generate your Wrapped insights.
       </li>
       <li>
-        <strong>Music Rooms &amp; Chat (Optional):</strong> When you join a Music Room, your
-        display name, user ID, playback state, and chat messages you send in the room are stored in
-        Cloud Firestore so other room participants can listen and chat together in real time.
+        <strong>Library &amp; Preferences:</strong> Your playlists, liked songs, downloads metadata,
+        and app settings are stored locally on your device and synced to Cloud Firestore for your
+        account.
+      </li>
+      <li>
+        <strong>Music Rooms &amp; Chat:</strong> When you join a Music Room, your display name,
+        user ID, playback state, and chat messages you send in the room are stored in Cloud
+        Firestore so other room participants can listen and chat together in real time.
       </li>
       <li>
         <strong>Approximate Region for Radio:</strong> When you open the Radio tab, the app may
@@ -121,11 +127,6 @@
         <strong>WebView &amp; Links:</strong> If you use in-app web features or open external links
         (such as YouTube or announcement pages), standard browser/WebView session data or cookies
         may be stored locally on your device.
-      </li>
-      <li>
-        <strong>Diagnostics:</strong> ShivaayMusic does <strong>not</strong> include Firebase
-        Analytics, Crashlytics, or third-party ad trackers. Basic device and app version details are
-        only shared if you manually choose to submit a bug report.
       </li>
     </ul>
 
@@ -146,7 +147,7 @@
       <li>
         <strong>Notifications (<code>POST_NOTIFICATIONS</code>,
         <code>ACCESS_NOTIFICATION_POLICY</code>):</strong> To display lock-screen/notification media
-        controls and optional app update or announcement alerts.
+        controls and app update or announcement alerts.
       </li>
       <li>
         <strong>Background Playback &amp; Timers (<code>FOREGROUND_SERVICE</code>,
@@ -169,8 +170,9 @@
     <p>ShivaayMusic relies on the following services:</p>
     <ul>
       <li>
-        <strong>Google Firebase (Authentication &amp; Cloud Firestore):</strong> For optional
-        account sign-in, cloud library sync, Music Rooms, and in-app announcements.
+        <strong>Google Firebase (Authentication &amp; Cloud Firestore):</strong> For required
+        account sign-in, cloud library sync, listening analytics/Wrapped, Music Rooms, and in-app
+        announcements.
       </li>
       <li>
         <strong>Public Media &amp; Radio Streams:</strong> For streaming music, podcasts, and radio
@@ -191,10 +193,9 @@
 
     <h2>5. Age Groups &amp; Family Safety</h2>
     <p>
-      ShivaayMusic is designed for music lovers of <strong>all age groups</strong>. Core music
-      streaming and local playback work without creating an account. If a younger user chooses to
-      use optional cloud sync, sign-in, or Music Room chat features, we recommend doing so with
-      parental or guardian guidance. We never serve third-party ads or sell personal data.
+      ShivaayMusic is designed for music lovers of <strong>all age groups</strong>. Younger users
+      signing in with Email/Password or Google Sign-In should do so with parental or guardian
+      guidance. We never serve third-party ads or sell personal data.
     </p>
 
     <h2>6. Changes to This Policy</h2>
