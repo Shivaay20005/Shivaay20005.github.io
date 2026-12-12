@@ -89,97 +89,118 @@
 
     <p>
       <strong>ShivaayMusic</strong> ("we", "our", or "the app") is developed and maintained by
-      <strong>Shivaay</strong>. This Privacy Policy explains how information is collected, used,
-      and protected when you use the ShivaayMusic mobile and desktop application.
+      <strong>Shivaay</strong>. This Privacy Policy explains what data ShivaayMusic accesses, how it
+      is used, and how your privacy is protected across Android, Windows, and other supported platforms.
     </p>
 
-    <h2>1. Information We Collect</h2>
+    <h2>1. Information We Collect &amp; Store</h2>
     <ul>
       <li>
-        <strong>Account Information (Optional):</strong> If you choose to sign in via Email/Password
-        or Google Sign-In (Firebase Authentication), we collect your email address, display name,
-        and profile photo URL solely to enable Cloud Sync, Music Rooms, and personalized features.
+        <strong>Account Information (Optional):</strong> Core music playback and local library
+        features work without signing in. If you choose to sign in using Email/Password or Google
+        Sign-In (via Firebase Authentication), we store your email address, display name, user ID,
+        and profile photo URL to enable Cloud Sync and Music Rooms.
       </li>
       <li>
-        <strong>Music Library &amp; Preferences:</strong> Your playlists, liked songs, listening
-        history (for Wrapped), and app settings are stored locally on your device and, if signed in,
-        synced securely to Cloud Firestore.
+        <strong>Library, Wrapped Stats &amp; Preferences:</strong> Playlists, liked songs, listening
+        history (used for your local Wrapped summary), and app settings are stored locally on your
+        device (via Hive). If you are signed in, your library and preferences may be synced to
+        Cloud Firestore.
       </li>
       <li>
-        <strong>Diagnostics:</strong> Basic device and app version information is only included if
-        you voluntarily choose to submit a bug report.
+        <strong>Music Rooms &amp; Chat (Optional):</strong> When you join a Music Room, your
+        display name, user ID, playback state, and chat messages you send in the room are stored in
+        Cloud Firestore so other room participants can listen and chat together in real time.
+      </li>
+      <li>
+        <strong>Approximate Region for Radio:</strong> When you open the Radio tab, the app may
+        perform an approximate IP-based region/city lookup to suggest nearby radio stations.
+        ShivaayMusic does <strong>not</strong> request or collect GPS / precise device location.
+      </li>
+      <li>
+        <strong>WebView &amp; Links:</strong> If you use in-app web features or open external links
+        (such as YouTube or announcement pages), standard browser/WebView session data or cookies
+        may be stored locally on your device.
+      </li>
+      <li>
+        <strong>Diagnostics:</strong> ShivaayMusic does <strong>not</strong> include Firebase
+        Analytics, Crashlytics, or third-party ad trackers. Basic device and app version details are
+        only shared if you manually choose to submit a bug report.
       </li>
     </ul>
 
     <h2>2. Permissions Used (Android)</h2>
-    <p>ShivaayMusic requests only the permissions required for its features:</p>
+    <p>ShivaayMusic only requests permissions needed for the features you use:</p>
     <ul>
       <li>
-        <strong>Internet (<code>INTERNET</code>):</strong> To stream audio, fetch metadata, sync your
-        library, and connect to Music Rooms.
+        <strong>Internet (<code>INTERNET</code>):</strong> To stream audio, load artwork/metadata,
+        sync your library, browse radio stations, and connect to Music Rooms.
       </li>
       <li>
         <strong>Audio &amp; Media Storage (<code>READ_MEDIA_AUDIO</code>, <code>READ_MEDIA_VIDEO</code>,
         <code>READ_MEDIA_IMAGES</code>, <code>READ_EXTERNAL_STORAGE</code>,
-        <code>WRITE_EXTERNAL_STORAGE</code>, <code>MANAGE_EXTERNAL_STORAGE</code>):</strong> To play
-        local music files and save downloaded tracks or offline cache on your device.
+        <code>WRITE_EXTERNAL_STORAGE</code>, <code>MANAGE_EXTERNAL_STORAGE</code>):</strong> To scan
+        and play local audio files on your device and save downloaded tracks, artwork, or exported
+        playlists.
       </li>
       <li>
         <strong>Notifications (<code>POST_NOTIFICATIONS</code>,
-        <code>ACCESS_NOTIFICATION_POLICY</code>):</strong> To show media playback controls and
-        release/announcement alerts.
+        <code>ACCESS_NOTIFICATION_POLICY</code>):</strong> To display lock-screen/notification media
+        controls and optional app update or announcement alerts.
       </li>
       <li>
-        <strong>Background Playback (<code>FOREGROUND_SERVICE</code>,
+        <strong>Background Playback &amp; Timers (<code>FOREGROUND_SERVICE</code>,
         <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>WAKE_LOCK</code>,
         <code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>):</strong>
-        To keep music playing smoothly in the background and support sleep timers/alarms.
+        To keep audio playing reliably in the background and run sleep timers.
       </li>
       <li>
-        <strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Used only when you actively trigger
-        voice search. Audio is not recorded or stored in the background.
+        <strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Used strictly when you tap voice
+        search to convert your speech into a search query. Audio is not recorded or stored in the
+        background.
       </li>
       <li>
-        <strong>Biometrics (<code>USE_BIOMETRIC</code>):</strong> Used locally on your device if you
-        enable app/privacy lock; biometric data never leaves your device.
+        <strong>Biometrics (<code>USE_BIOMETRIC</code>):</strong> Used locally on your device when
+        you enable biometric app lock; biometric credentials never leave your device.
       </li>
     </ul>
 
     <h2>3. Third-Party Services</h2>
-    <p>ShivaayMusic uses:</p>
+    <p>ShivaayMusic relies on the following services:</p>
     <ul>
       <li>
-        <strong>Google Firebase</strong> (Authentication, Cloud Firestore, Cloud Messaging) for
-        optional account sync and notifications.
+        <strong>Google Firebase (Authentication &amp; Cloud Firestore):</strong> For optional
+        account sign-in, cloud library sync, Music Rooms, and in-app announcements.
       </li>
       <li>
-        <strong>Public Media Streams</strong> for streaming audio content.
+        <strong>Public Media &amp; Radio Streams:</strong> For streaming music, podcasts, and radio
+        stations.
       </li>
     </ul>
     <p>
-      We do <strong>not</strong> sell, rent, or trade your personal data to advertisers or third
-      parties. ShivaayMusic contains no third-party ads.
+      We do <strong>not</strong> sell, rent, or trade your personal data. ShivaayMusic has
+      <strong>no third-party advertising SDKs</strong>.
     </p>
 
-    <h2>4. Data Deletion &amp; User Rights</h2>
+    <h2>4. Data Retention &amp; Deletion</h2>
     <p>
-      You can delete your account and synced cloud data at any time from the app settings or by
-      contacting us directly. Local data can be cleared by uninstalling the app or clearing app
-      storage.
+      You can delete your synced cloud profile/data or sign out at any time from the app settings,
+      or request deletion by contacting us. Local data (downloads, cache, playlists, Wrapped
+      history) can be removed anytime by clearing app data or uninstalling the app.
     </p>
 
     <h2>5. Age Groups &amp; Family Safety</h2>
     <p>
       ShivaayMusic is designed for music lovers of <strong>all age groups</strong>. Core music
       streaming and local playback work without creating an account. If a younger user chooses to
-      use optional cloud sync or account sign-in features, we recommend doing so with parental or
-      guardian guidance. We never serve third-party ads or sell personal data.
+      use optional cloud sync, sign-in, or Music Room chat features, we recommend doing so with
+      parental or guardian guidance. We never serve third-party ads or sell personal data.
     </p>
 
     <h2>6. Changes to This Policy</h2>
     <p>
-      We may update this Privacy Policy from time to time. Updates will be posted on this page with
-      a revised "Last Updated" date.
+      We may update this Privacy Policy from time to time. Any changes will be posted on this page
+      with an updated "Last Updated" date.
     </p>
 
     <h2>7. Contact Us</h2>
