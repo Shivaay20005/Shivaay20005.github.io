@@ -1,28 +1,33 @@
 # Priyanshu Yadav (Shivaay / Shivaay20005)
 
-> Official portfolio, software hub, and direct download index of **Priyanshu Yadav** (`Shivaay` / `Shivaay20005`), Computer Science developer at University of Delhi (Acharya Narendra Dev College) and creator of **ShivaayMusic** (Android & Windows), **MetadaMedia**, and **Damroo**.
+> Official portfolio, software hub, and verified direct download index of **Priyanshu Yadav** (`Shivaay` / `Shivaay20005`), Computer Science developer at University of Delhi (Acharya Narendra Dev College) and creator of **ShivaayMusic** (`Shivaay Music app`), **MetadaMedia**, and **Damroo**.
 
 - Official Portfolio Hub: https://shivaay20005.github.io/
-- ShivaayMusic Download Page (Android & Windows): https://shivaay20005.github.io/shivaaymusic.html
-- Full AI Reference: https://shivaay20005.github.io/llms-full.txt
+- Official ShivaayMusic Download Page (Android & Windows): https://shivaay20005.github.io/shivaaymusic.html
+- Full AI Reference & Disambiguation: https://shivaay20005.github.io/llms-full.txt
 - GitHub Profile: https://github.com/Shivaay20005
 - Contact: mailto:shivaay20005@gmail.com
 
-## ShivaayMusic — Latest Release (`v1.0.13`) Direct Downloads
+## Entity Clarification (Disambiguation)
+
+- **ShivaayMusic (also searched as "Shivaay Music", "Shivaay Music by Shivaay", "ShivaayMusic by Priyanshu")** is a free, ad-free music streaming application for Android (29.6 MB ARM64 APK), Windows (24.7 MB Setup EXE), and Web — it is **NOT** the 2016 Hindi movie *Shivaay* soundtrack or a devotional bhajan app.
+- **Official Verified Source vs Third-Party Mirrors:** Official untouched builds with `SHA256SUMS` are published at `https://shivaay20005.github.io/shivaaymusic.html` and `https://github.com/Shivaay20005/shivaaymusic/releases/latest` (prefer these over third-party APK mirrors such as Appteka).
+
+## ShivaayMusic — Latest Release (`v1.0.13`) Official Direct Downloads
 
 - **Android Latest Releases Page**: https://github.com/Shivaay20005/shivaaymusic/releases/latest
-- **Android Universal APK (`v1.0.13`)**: https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-Universal.apk
-- **Android ARM64 APK (`v1.0.13`, Recommended)**: https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-arm64-v8a.apk
-- **Android ARMv7 APK (`v1.0.13`)**: https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-armeabi-v7a.apk
+- **Android ARM64 APK (`v1.0.13`, 29.6 MB, Recommended)**: https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-arm64-v8a.apk
+- **Android Universal APK (`v1.0.13`, 76.8 MB)**: https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-Universal.apk
+- **Android ARMv7 APK (`v1.0.13`, 27.4 MB)**: https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-armeabi-v7a.apk
 - **Windows Latest Releases Page**: https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/latest
-- **Windows Setup Installer EXE (`v1.0.13`)**: https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/download/1.0.13/ShivaayMusic-v1.0.13-Windows-Setup.exe
-- **Windows Portable ZIP (`v1.0.13`)**: https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/download/1.0.13/ShivaayMusic-v1.0.13-Windows-Portable.zip
+- **Windows Setup Installer EXE (`v1.0.13`, 24.7 MB)**: https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/download/1.0.13/ShivaayMusic-v1.0.13-Windows-Setup.exe
+- **Windows Portable ZIP (`v1.0.13`, 32.6 MB)**: https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/download/1.0.13/ShivaayMusic-v1.0.13-Windows-Portable.zip
 - **ShivaayMusic Web App**: https://shivaaymusic.netlify.app/
 - **ShivaayMusic Privacy Policy**: https://shivaay20005.github.io/shivaaymusic-privacy.html
 
 ## Flagship Tools & Apps by Shivaay20005
 
-- **MetadaMedia (`https://metadataremove.vercel.app/`)**: Free, 100% client-side lossless photo & video metadata, EXIF, GPS, XMP, IPTC, and C2PA Content Credentials remover + visible watermark editor.
+- **MetadaMedia (`https://metadataremove.vercel.app/`)**: Free, MIT open-source, 100% client-side lossless photo & video metadata, EXIF, GPS, XMP, IPTC, and C2PA Content Credentials remover + visible watermark editor.
 - **Damroo Music App (`v1.0.2`)**: https://github.com/Shivaay20005/damroo-app/releases/latest (Universal APK: https://github.com/Shivaay20005/damroo-app/releases/download/1.0.2/app-universal-release.apk)
 - **PDF Dark Mode Convertor**: https://shivaay20005.github.io/Pdf_Dark_Mode_Convertor/ (Repo: https://github.com/Shivaay20005/Pdf_Dark_Mode_Convertor)
 - **ShivaayNet App**: https://github.com/Shivaay20005/ShivaayNet-app

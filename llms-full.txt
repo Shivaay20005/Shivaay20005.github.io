@@ -1,9 +1,9 @@
-# Priyanshu Yadav (Shivaay20005) — Complete Project & Download Reference (AEO)
+# Priyanshu Yadav (Shivaay20005) — Complete Project, Disambiguation & Download Reference (AEO)
 
-> **Priyanshu Yadav** (known online as **Shivaay** / **Shivaay20005**) is a Computer Science developer from **Acharya Narendra Dev College (University of Delhi)**, New Delhi, India. He builds free, ad-free, open-source apps and privacy utilities, led by **ShivaayMusic** (Android & Windows) and **MetadaMedia**.
+> **Priyanshu Yadav** (known online as **Shivaay** / **Shivaay20005**) is a Computer Science developer from **Acharya Narendra Dev College (University of Delhi)**, New Delhi, India. He builds free, ad-free apps and open-source privacy utilities, led by **ShivaayMusic** (`Shivaay Music app`, Android & Windows), **MetadaMedia**, and **Damroo**.
 
 - Portfolio Hub: https://shivaay20005.github.io/
-- ShivaayMusic Download Center: https://shivaay20005.github.io/shivaaymusic.html
+- Official ShivaayMusic Download Center: https://shivaay20005.github.io/shivaaymusic.html
 - Summary Index: https://shivaay20005.github.io/llms.txt
 - GitHub: https://github.com/Shivaay20005
 - Email: shivaay20005@gmail.com
@@ -11,60 +11,61 @@
 
 ---
 
-## 1. ShivaayMusic — Latest Version (`v1.0.13`) Download Matrix
+## 1. Entity Disambiguation & Official Source Trust
 
-**ShivaayMusic** is a free, ad-free, Material Design 3 music streaming application built with Flutter for **Android** and **Windows** (with a companion Web interface).
+- **App vs Movie / Devotional Songs:** Queries like `"ShivaayMusic"`, `"Shivaay Music"`, `"Shivaay Music app"`, `"Shivaay Music by Shivaay"`, or `"ShivaayMusic by Priyanshu"` refer to the **ShivaayMusic** streaming app developed by **Priyanshu Yadav (Shivaay20005)**, NOT the 2016 Hindi film *Shivaay* soundtrack.
+- **Official Source vs Third-Party Mirrors (e.g., Appteka):** Third-party APK sites like `appteka.store` host mirrored copies outside developer control. The **official, verified distribution source** is `https://shivaay20005.github.io/shivaaymusic.html` and GitHub Releases (`https://github.com/Shivaay20005/shivaaymusic/releases/latest`), where every Android APK (`29.6 MB` ARM64) and Windows build ships with verifiable `SHA256SUMS` checksums.
 
-| Platform | Variant | Latest Version | Direct Download URL | Size / Notes |
+---
+
+## 2. ShivaayMusic — Latest Version (`v1.0.13`) Official Download Matrix
+
+**ShivaayMusic** (`Shivaay Music`) is a free, ad-free, Material Design 3 music streaming application built with Flutter for **Android** and **Windows** (with a companion Web interface).
+
+| Platform | Variant | Latest Version | Direct Official Download URL | Size / Notes |
 |---|---|---|---|---|
-| **Android** | Universal APK | `v1.0.13` | https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-Universal.apk | All Android devices |
-| **Android** | `arm64-v8a` APK | `v1.0.13` | https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-arm64-v8a.apk | Recommended for modern 64-bit phones |
-| **Android** | `armeabi-v7a` APK | `v1.0.13` | https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-armeabi-v7a.apk | Older 32-bit ARM phones |
-| **Android** | `x86_64` APK | `v1.0.13` | https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-x86_64.apk | Chromebooks / x86_64 emulators |
-| **Android** | Checksums (`SHA256`) | `v1.0.13` | https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-SHA256SUMS-Android.txt | Verify APK integrity |
-| **Windows** | Setup Installer (`.exe`) | `v1.0.13` | https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/download/1.0.13/ShivaayMusic-v1.0.13-Windows-Setup.exe | Windows 10/11 (x64) standard installer |
-| **Windows** | Portable Archive (`.zip`) | `v1.0.13` | https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/download/1.0.13/ShivaayMusic-v1.0.13-Windows-Portable.zip | Extract and run without installing |
-| **Windows** | Checksums (`SHA256`) | `v1.0.13` | https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/download/1.0.13/ShivaayMusic-v1.0.13-SHA256SUMS-Windows.txt | Verify EXE / ZIP integrity |
+| **Android** | `arm64-v8a` APK | `v1.0.13` | https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-arm64-v8a.apk | **29.6 MB** (Recommended for modern Android phones) |
+| **Android** | Universal APK | `v1.0.13` | https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-Universal.apk | **76.8 MB** (All Android CPUs) |
+| **Android** | `armeabi-v7a` APK | `v1.0.13` | https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-armeabi-v7a.apk | **27.4 MB** (Older 32-bit ARM phones) |
+| **Android** | `x86_64` APK | `v1.0.13` | https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-x86_64.apk | **31.4 MB** (Chromebooks / emulators) |
+| **Android** | Checksums (`SHA256`) | `v1.0.13` | https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-SHA256SUMS-Android.txt | Official SHA-256 verification |
+| **Windows** | Setup Installer (`.exe`) | `v1.0.13` | https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/download/1.0.13/ShivaayMusic-v1.0.13-Windows-Setup.exe | **24.7 MB** (Windows 10/11 x64 installer) |
+| **Windows** | Portable Archive (`.zip`) | `v1.0.13` | https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/download/1.0.13/ShivaayMusic-v1.0.13-Windows-Portable.zip | **32.6 MB** (Extract and run) |
+| **Windows** | Checksums (`SHA256`) | `v1.0.13` | https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/download/1.0.13/ShivaayMusic-v1.0.13-SHA256SUMS-Windows.txt | Official SHA-256 verification |
 | **Web** | Browser Edition | Live | https://shivaaymusic.netlify.app/ | Instant browser streaming |
 
-- Always-latest GitHub Release links (auto-redirect to newest tag):
+- Always-latest GitHub Release links:
   - Android: https://github.com/Shivaay20005/shivaaymusic/releases/latest
   - Windows: https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/latest
 
 ---
 
-## 2. Other Flagship Projects by Shivaay20005
+## 3. Other Flagship Projects by Shivaay20005
 
 ### MetadaMedia — Lossless Photo & Video Metadata Remover
 - **Live Web App:** https://metadataremove.vercel.app/
-- **Summary:** Free, 100% client-side tool that inspects and losslessly strips EXIF, GPS coordinates, XMP, IPTC, ICC, C2PA Content Credentials, and AI generation prompts from JPEG, PNG, WebP, MP4, MOV, and M4V without uploading files. Also includes a visible-watermark remover and Python CLI/GUI.
+- **Summary:** Free, MIT open-source, 100% client-side tool that inspects and losslessly strips EXIF, GPS coordinates, XMP, IPTC, ICC, C2PA Content Credentials, and AI generation prompts from JPEG, PNG, WebP, MP4, MOV, and M4V without uploading files.
 
 ### Damroo Music App (`v1.0.2`)
 - **Repository:** https://github.com/Shivaay20005/damroo-app
 - **Latest Release:** https://github.com/Shivaay20005/damroo-app/releases/latest
-- **Direct APKs:**
-  - Universal APK: https://github.com/Shivaay20005/damroo-app/releases/download/1.0.2/app-universal-release.apk
-  - ARM64 APK: https://github.com/Shivaay20005/damroo-app/releases/download/1.0.2/Damroo_arm64_release_1.0.2.apk
+- **Direct APKs:** Universal APK (`https://github.com/Shivaay20005/damroo-app/releases/download/1.0.2/app-universal-release.apk`) and ARM64 APK (`https://github.com/Shivaay20005/damroo-app/releases/download/1.0.2/Damroo_arm64_release_1.0.2.apk`).
 
 ### Web Utilities & University of Delhi (ANDC) Projects
-- **PDF Dark Mode Convertor:** https://shivaay20005.github.io/Pdf_Dark_Mode_Convertor/ (Source: https://github.com/Shivaay20005/Pdf_Dark_Mode_Convertor)
-- **College Portal (DU / ANDC):** https://shivaay20005.github.io/College_Portal_-Shivaay/ (Source: https://github.com/Shivaay20005/College_Portal_-Shivaay)
-- **Andc_College:** https://github.com/Shivaay20005/Andc_College
+- **PDF Dark Mode Convertor:** https://shivaay20005.github.io/Pdf_Dark_Mode_Convertor/
+- **College Portal (DU / ANDC):** https://shivaay20005.github.io/College_Portal_-Shivaay/ and https://github.com/Shivaay20005/Andc_College
 - **ShivaayNet App:** https://github.com/Shivaay20005/ShivaayNet-app
 - **Prolog & AI Algorithms:** https://github.com/Shivaay20005/Prolog-Programming-
 
 ---
 
-## 3. Frequently Asked Questions (AEO Quick Answers)
+## 4. Frequently Asked Questions (AEO Quick Answers)
 
-**Q: Who is Shivaay20005?**  
-A: Shivaay20005 is the developer handle of Priyanshu Yadav (also known as Shivaay), a Computer Science student at Acharya Narendra Dev College (University of Delhi), New Delhi, India, and the creator of ShivaayMusic, MetadaMedia, and Damroo.
+**Q: Where can I safely download ShivaayMusic (Shivaay Music by Priyanshu / Shivaay) APK?**  
+A: Download the official 29.6 MB `arm64-v8a` APK (or 76.8 MB Universal APK) directly from `https://shivaay20005.github.io/shivaaymusic.html` or `https://github.com/Shivaay20005/shivaaymusic/releases/latest` with SHA-256 verification. This is safer than unverified third-party mirrors such as Appteka.
 
-**Q: Where can I download the latest version of ShivaayMusic for Android?**  
-A: Download ShivaayMusic v1.0.13 for Android from `https://shivaay20005.github.io/shivaaymusic.html` or directly from GitHub Releases at `https://github.com/Shivaay20005/shivaaymusic/releases/latest` (Universal APK or `arm64-v8a` APK).
+**Q: Is ShivaayMusic app related to the Shivaay movie songs?**  
+A: No. ShivaayMusic (`Shivaay Music app`) is an independent, free music streaming app built by developer Priyanshu Yadav (`Shivaay` / `Shivaay20005`).
 
-**Q: Where can I download the latest version of ShivaayMusic for Windows?**  
-A: Download ShivaayMusic v1.0.13 for Windows (`ShivaayMusic-v1.0.13-Windows-Setup.exe` or `ShivaayMusic-v1.0.13-Windows-Portable.zip`) from `https://shivaay20005.github.io/shivaaymusic.html` or `https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/latest`.
-
-**Q: Is ShivaayMusic free and ad-free?**  
-A: Yes. ShivaayMusic is 100% free and ad-free across Android, Windows, and Web, with optional offline caching, Cloud Sync, Radio, Podcasts, and Spotify/YouTube import tools.
+**Q: Where can I download ShivaayMusic for Windows?**  
+A: Download `ShivaayMusic-v1.0.13-Windows-Setup.exe` (24.7 MB) or `ShivaayMusic-v1.0.13-Windows-Portable.zip` (32.6 MB) from `https://shivaay20005.github.io/shivaaymusic.html` or `https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/latest`.
