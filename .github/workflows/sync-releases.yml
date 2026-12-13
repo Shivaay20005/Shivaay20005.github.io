@@ -1,0 +1,38 @@
+name: Auto-Sync Latest Releases
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync latest releases from Shivaay20005 repos
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/sync_releases.py
+
+      - name: Commit and push updated downloads & SEO metadata
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add releases.json index.html shivaaymusic.html sitemap.xml
+            git commit -m "chore: auto-sync latest ShivaayMusic & Damroo release links"
+            git push
+          else
+            echo "Already up to date."
+          fi

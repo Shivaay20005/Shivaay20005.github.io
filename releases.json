@@ -1,0 +1,24 @@
+{
+  "updated_at": "2026-12-13",
+  "shivaaymusic_android": {
+    "version": "1.0.13",
+    "release_url": "https://github.com/Shivaay20005/shivaaymusic/releases/tag/1.0.13",
+    "arm64_url": "https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-arm64-v8a.apk",
+    "arm64_size": "29.6 MB",
+    "universal_url": "https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-Universal.apk",
+    "universal_size": "76.8 MB"
+  },
+  "shivaaymusic_windows": {
+    "version": "1.0.13",
+    "release_url": "https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/tag/1.0.13",
+    "exe_url": "https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/download/1.0.13/ShivaayMusic-v1.0.13-Windows-Setup.exe",
+    "exe_size": "24.7 MB",
+    "zip_url": "https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/download/1.0.13/ShivaayMusic-v1.0.13-Windows-Portable.zip",
+    "zip_size": "32.6 MB"
+  },
+  "damroo": {
+    "version": "1.0.2",
+    "release_url": "https://github.com/Shivaay20005/damroo-app/releases/tag/1.0.2",
+    "apk_url": "https://github.com/Shivaay20005/damroo-app/releases/download/1.0.2/app-universal-release.apk"
+  }
+}
