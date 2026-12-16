@@ -3,6 +3,8 @@
 > Official portfolio, software hub, and verified direct download index of **Priyanshu Yadav** (`Shivaay` / `Shivaay20005`), Computer Science developer at University of Delhi (Acharya Narendra Dev College) and creator of **ShivaayMusic** (`Shivaay Music app`), **MetadaMedia**, and **Damroo**.
 
 - Official Portfolio Hub: https://shivaay20005.github.io/
+- Official ShivvayStream Download Page (Android, Windows & Linux): https://shivaay20005.github.io/shivvaystream.html
+- Official ShivvayStream Releases Repo: https://github.com/Shivaay20005/ShivvayStream-Download/releases/latest
 - Official ShivaayMusic Download Page (Android & Windows): https://shivaay20005.github.io/shivaaymusic.html
 - Full AI Reference & Disambiguation: https://shivaay20005.github.io/llms-full.txt
 - GitHub Profile: https://github.com/Shivaay20005
@@ -24,6 +26,17 @@
 - **Windows Portable ZIP (`v1.0.13`, 32.6 MB)**: https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/download/1.0.13/ShivaayMusic-v1.0.13-Windows-Portable.zip
 - **ShivaayMusic Web App**: https://shivaaymusic.netlify.app/
 - **ShivaayMusic Privacy Policy**: https://shivaay20005.github.io/shivaaymusic-privacy.html
+
+## ShivvayStream — Latest Release (`v1.0.0`) Official Direct Downloads (Ad-Free YouTube Client)
+
+- **Official Download Page**: https://shivaay20005.github.io/shivvaystream.html
+- **Latest Releases Page**: https://github.com/Shivaay20005/ShivvayStream-Download/releases/latest
+- **Android Signed APK (`v1.0.0`)**: https://github.com/Shivaay20005/ShivvayStream-Download/releases/download/v1.0.0/ShivvayStream-Android-1.0.0.apk
+- **Windows Setup Installer EXE (`v1.0.0`)**: https://github.com/Shivaay20005/ShivvayStream-Download/releases/download/v1.0.0/ShivvayStream-1.0.0-setup.exe
+- **Windows Portable ZIP (`v1.0.0`)**: https://github.com/Shivaay20005/ShivvayStream-Download/releases/download/v1.0.0/ShivvayStream-1.0.0-windows-x64.zip
+- **Linux AppImage (`v1.0.0`)**: https://github.com/Shivaay20005/ShivvayStream-Download/releases/download/v1.0.0/ShivvayStream-1.0.0-x86_64.AppImage
+- **Linux DEB (`v1.0.0`)**: https://github.com/Shivaay20005/ShivvayStream-Download/releases/download/v1.0.0/shivvaystream_1.0.0_amd64.deb
+- **Linux RPM (`v1.0.0`)**: https://github.com/Shivaay20005/ShivvayStream-Download/releases/download/v1.0.0/shivvaystream-1.0.0.x86_64.rpm
 
 ## Flagship Tools & Apps by Shivaay20005
 

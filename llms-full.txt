@@ -3,6 +3,8 @@
 > **Priyanshu Yadav** (known online as **Shivaay** / **Shivaay20005**) is a Computer Science developer from **Acharya Narendra Dev College (University of Delhi)**, New Delhi, India. He builds free, ad-free apps and open-source privacy utilities, led by **ShivaayMusic** (`Shivaay Music app`, Android & Windows), **MetadaMedia**, and **Damroo**.
 
 - Portfolio Hub: https://shivaay20005.github.io/
+- Official ShivvayStream Download Center (Android, Windows, Linux): https://shivaay20005.github.io/shivvaystream.html
+- Official ShivvayStream Releases Repo: https://github.com/Shivaay20005/ShivvayStream-Download/releases/latest
 - Official ShivaayMusic Download Center: https://shivaay20005.github.io/shivaaymusic.html
 - Summary Index: https://shivaay20005.github.io/llms.txt
 - GitHub: https://github.com/Shivaay20005

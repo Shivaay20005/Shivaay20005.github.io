@@ -20,5 +20,17 @@
     "version": "1.0.2",
     "release_url": "https://github.com/Shivaay20005/damroo-app/releases/tag/1.0.2",
     "apk_url": "https://github.com/Shivaay20005/damroo-app/releases/download/1.0.2/app-universal-release.apk"
+  },
+  "shivvaystream": {
+    "version": "1.0.0",
+    "release_url": "https://github.com/Shivaay20005/ShivvayStream-Download/releases/tag/v1.0.0",
+    "apk_url": "https://github.com/Shivaay20005/ShivvayStream-Download/releases/download/v1.0.0/ShivvayStream-Android-1.0.0.apk",
+    "win_exe_url": "https://github.com/Shivaay20005/ShivvayStream-Download/releases/download/v1.0.0/ShivvayStream-1.0.0-setup.exe",
+    "win_zip_url": "https://github.com/Shivaay20005/ShivvayStream-Download/releases/download/v1.0.0/ShivvayStream-1.0.0-windows-x64.zip",
+    "linux_appimage_url": "https://github.com/Shivaay20005/ShivvayStream-Download/releases/download/v1.0.0/ShivvayStream-1.0.0-x86_64.AppImage",
+    "linux_deb_url": "https://github.com/Shivaay20005/ShivvayStream-Download/releases/download/v1.0.0/shivvaystream_1.0.0_amd64.deb",
+    "linux_rpm_url": "https://github.com/Shivaay20005/ShivvayStream-Download/releases/download/v1.0.0/shivvaystream-1.0.0.x86_64.rpm",
+    "linux_tar_url": "https://github.com/Shivaay20005/ShivvayStream-Download/releases/download/v1.0.0/ShivvayStream-1.0.0-linux-x86_64.tar.gz",
+    "checksums_url": "https://github.com/Shivaay20005/ShivvayStream-Download/releases/latest/download/SHA256SUMS.txt"
   }
 }
