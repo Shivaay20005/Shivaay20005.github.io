@@ -1,48 +1,34 @@
 # Priyanshu Yadav (Shivaay / Shivaay20005)
 
-> Official portfolio, software hub, and verified direct download index of **Priyanshu Yadav** (`Shivaay` / `Shivaay20005`), Computer Science developer at University of Delhi (Acharya Narendra Dev College) and creator of **ShivaayMusic** (`Shivaay Music app`), **MetadaMedia**, and **Damroo**.
+> Official portfolio, software hub and verified direct download index of **Priyanshu Yadav** (`Shivaay` / `Shivaay20005`), Computer Science developer at University of Delhi (Acharya Narendra Dev College) and creator of **ShivvayMusic**, **ShivvayStream**, **MetadaMedia**, and **Damroo**.
 
 - Official Portfolio Hub: https://shivaay20005.github.io/
-- Official ShivvayStream Download Page (Android, Windows & Linux): https://shivaay20005.github.io/shivvaystream.html
+- Official ShivvayMusic Website (Android phone, Android TV, Wear OS): https://shivaay20005.github.io/ShivvayMusic-Download/
+- Official ShivvayMusic Downloads (v1.0.4): https://shivaay20005.github.io/ShivvayMusic-Download/download/
+- Official ShivvayMusic Install Guide: https://shivaay20005.github.io/ShivvayMusic-Download/install/
+- Official ShivvayMusic Privacy Policy: https://shivaay20005.github.io/ShivvayMusic-Download/privacy/
+- Official ShivvayStream Downloads (Android, Windows, Linux): https://shivaay20005.github.io/shivvaystream.html
 - Official ShivvayStream Releases Repo: https://github.com/Shivaay20005/ShivvayStream-Download/releases/latest
-- Official ShivaayMusic Download Page (Android & Windows): https://shivaay20005.github.io/shivaaymusic.html
 - Full AI Reference & Disambiguation: https://shivaay20005.github.io/llms-full.txt
 - GitHub Profile: https://github.com/Shivaay20005
 - Contact: mailto:shivaay20005@gmail.com
 
-## Entity Clarification (Disambiguation)
+## ShivvayMusic — Latest Release (`v1.0.4`)
 
-- **ShivaayMusic (also searched as "Shivaay Music", "Shivaay Music by Shivaay", "ShivaayMusic by Priyanshu")** is a free, ad-free music streaming application for Android (29.6 MB ARM64 APK), Windows (24.7 MB Setup EXE), and Web — it is **NOT** the 2016 Hindi movie *Shivaay* soundtrack or a devotional bhajan app.
-- **Official Verified Source vs Third-Party Mirrors:** Official untouched builds with `SHA256SUMS` are published at `https://shivaay20005.github.io/shivaaymusic.html` and `https://github.com/Shivaay20005/shivaaymusic/releases/latest` (prefer these over third-party APK mirrors such as Appteka).
-
-## ShivaayMusic — Latest Release (`v1.0.13`) Official Direct Downloads
-
-- **Android Latest Releases Page**: https://github.com/Shivaay20005/shivaaymusic/releases/latest
-- **Android ARM64 APK (`v1.0.13`, 29.6 MB, Recommended)**: https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-arm64-v8a.apk
-- **Android Universal APK (`v1.0.13`, 76.8 MB)**: https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-Universal.apk
-- **Android ARMv7 APK (`v1.0.13`, 27.4 MB)**: https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-armeabi-v7a.apk
-- **Windows Latest Releases Page**: https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/latest
-- **Windows Setup Installer EXE (`v1.0.13`, 24.7 MB)**: https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/download/1.0.13/ShivaayMusic-v1.0.13-Windows-Setup.exe
-- **Windows Portable ZIP (`v1.0.13`, 32.6 MB)**: https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/download/1.0.13/ShivaayMusic-v1.0.13-Windows-Portable.zip
-- **ShivaayMusic Web App**: https://shivaaymusic.netlify.app/
-- **ShivaayMusic Privacy Policy**: https://shivaay20005.github.io/shivaaymusic-privacy.html
-
-## ShivvayStream — Latest Release (`v1.0.0`) Official Direct Downloads (Ad-Free YouTube Client)
-
-- **Official Download Page**: https://shivaay20005.github.io/shivvaystream.html
-- **Latest Releases Page**: https://github.com/Shivaay20005/ShivvayStream-Download/releases/latest
-- **Android Signed APK (`v1.0.0`)**: https://github.com/Shivaay20005/ShivvayStream-Download/releases/download/v1.0.0/ShivvayStream-Android-1.0.0.apk
-- **Windows Setup Installer EXE (`v1.0.0`)**: https://github.com/Shivaay20005/ShivvayStream-Download/releases/download/v1.0.0/ShivvayStream-1.0.0-setup.exe
-- **Windows Portable ZIP (`v1.0.0`)**: https://github.com/Shivaay20005/ShivvayStream-Download/releases/download/v1.0.0/ShivvayStream-1.0.0-windows-x64.zip
-- **Linux AppImage (`v1.0.0`)**: https://github.com/Shivaay20005/ShivvayStream-Download/releases/download/v1.0.0/ShivvayStream-1.0.0-x86_64.AppImage
-- **Linux DEB (`v1.0.0`)**: https://github.com/Shivaay20005/ShivvayStream-Download/releases/download/v1.0.0/shivvaystream_1.0.0_amd64.deb
-- **Linux RPM (`v1.0.0`)**: https://github.com/Shivaay20005/ShivvayStream-Download/releases/download/v1.0.0/shivvaystream-1.0.0.x86_64.rpm
+- **What it is:** free, ad-free music player for Android 8.0+ phones and tablets, Android TV / Google TV (separate APK), and Wear OS 3+ watches. Kotlin and Jetpack Compose with a hybrid Rust core. GPL-3.0. Not affiliated with Google, YouTube or YouTube Music.
+- **Published:** 1 January 2027. Package id `com.shivaaymusic.in`.
+- **Official Download Mirror:** https://github.com/Shivaay20005/ShivvayMusic-Download/releases/latest
+- **Android phone/tablet APK (`v1.0.4`, arm64-v8a, 40.7 MB, recommended):** https://github.com/Shivaay20005/ShivvayMusic-Download/releases/download/v1.0.4/ShivvayMusic-v1.0.4-arm64-v8a.apk
+- **Android TV / Google TV APK (`v1.0.4`, 20.1 MB):** https://github.com/Shivaay20005/ShivvayMusic-Download/releases/download/v1.0.4/ShivvayMusic-TV-v1.0.4.apk
+- **Wear OS APK (`v1.0.4`, 30.0 MB):** https://github.com/Shivaay20005/ShivvayMusic-Download/releases/download/v1.0.4/ShivvayMusic-Wear-v1.0.4.apk
+- **Checksums:** https://github.com/Shivaay20005/ShivvayMusic-Download/releases/download/v1.0.4/SHA256SUMS.txt
 
 ## Flagship Tools & Apps by Shivaay20005
 
-- **MetadaMedia (`https://metadataremove.vercel.app/`)**: Free, MIT open-source, 100% client-side lossless photo & video metadata, EXIF, GPS, XMP, IPTC, and C2PA Content Credentials remover + visible watermark editor.
-- **Damroo Music App (`v1.0.2`)**: https://github.com/Shivaay20005/damroo-app/releases/latest (Universal APK: https://github.com/Shivaay20005/damroo-app/releases/download/1.0.2/app-universal-release.apk)
-- **PDF Dark Mode Convertor**: https://shivaay20005.github.io/Pdf_Dark_Mode_Convertor/ (Repo: https://github.com/Shivaay20005/Pdf_Dark_Mode_Convertor)
+- **ShivvayStream (`v1.0.0`)**: ad-free YouTube client for Android, Windows and Linux — https://shivaay20005.github.io/shivvaystream.html
+- **MetadaMedia (`https://metadataremove.vercel.app/`)**: free, MIT open-source, 100% client-side lossless photo and video metadata remover for EXIF, GPS, XMP, IPTC and C2PA Content Credentials.
+- **Damroo Music App (`v1.0.2`)**: https://github.com/Shivaay20005/damroo-app/releases/latest
+- **PDF Dark Mode Convertor**: https://shivaay20005.github.io/Pdf_Dark_Mode_Convertor/
 - **ShivaayNet App**: https://github.com/Shivaay20005/ShivaayNet-app
-- **College Portal (DU / ANDC)**: https://shivaay20005.github.io/College_Portal_-Shivaay/ and https://github.com/Shivaay20005/Andc_College
+- **College Portal (DU / ANDC)**: https://shivaay20005.github.io/College_Portal_-Shivaay/
 - **Prolog & AI Algorithms**: https://github.com/Shivaay20005/Prolog-Programming-
